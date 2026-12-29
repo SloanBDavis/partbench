@@ -1,5 +1,8 @@
 # Partbench
 
+> [!WARNING]
+> **Deprecated.** Partbench is no longer maintained. It has been replaced by **[Lathe](https://github.com/SloanBDavis/Lathe)**, a lean, agent-native code-CAD system. Please use Lathe instead.
+
 Partbench is an open-source, browser-native, AI-native CAD application.
 
 CADOps is the center. cad-core is the document authority. OCCT/WASM is the
